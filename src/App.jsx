@@ -11,7 +11,6 @@ import { WhyChooseUs } from './components/WhyChooseUs.jsx';
 import { RequestQuote } from './components/RequestQuote.jsx';
 import { FAQ } from './components/FAQ.jsx';
 import { Contact } from './components/Contact.jsx';
-import { BrochureDownload } from './components/BrochureDownload.jsx';
 import { Footer } from './components/Footer.jsx';
 import { DetailModal } from './components/DetailModal.jsx';
 import { AdminPanel } from './components/AdminPanel.jsx';
@@ -97,7 +96,6 @@ export default function App() {
         <HowWeWork />
         <WhyChooseUs />
         <RequestQuote />
-        <BrochureDownload />
         <FAQ />
         <Contact prefillSubject={inquirySubject} />
       </main>
