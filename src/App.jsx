@@ -84,7 +84,7 @@ export default function App() {
         Skip to main content
       </a>
 
-      <Navbar activeSection={activeSection} />
+      <Navbar activeSection={activeSection} onOpenAdmin={() => navigateTo('/admin')} />
 
       <main>
         <Hero />

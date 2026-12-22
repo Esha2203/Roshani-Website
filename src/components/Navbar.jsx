@@ -1,9 +1,9 @@
 import { useEffect, useState } from 'react';
-import { ArrowUpRight, Menu, X } from 'lucide-react';
+import { ArrowUpRight, Menu, Settings, X } from 'lucide-react';
 import { BRAND, NAV_LINKS } from '../data/content.js';
 import roshaniLogo from '../assets/roshani-logo.png';
 
-export function Navbar({ activeSection }) {
+export function Navbar({ activeSection, onOpenAdmin }) {
   const [scrolled, setScrolled] = useState(false);
   const [menuOpen, setMenuOpen] = useState(false);
 
@@ -78,7 +78,7 @@ export function Navbar({ activeSection }) {
           })}
         </div>
 
-        {/* Desktop CTA + Mobile Toggle */}
+        {/* Desktop CTA + Admin + Mobile Toggle */}
         <div className="flex items-center gap-3">
           <a
             href="#contact"
@@ -87,6 +87,18 @@ export function Navbar({ activeSection }) {
             <span>Get in Touch</span>
             <ArrowUpRight className="h-4 w-4" />
           </a>
+
+          {onOpenAdmin && (
+            <button
+              type="button"
+              onClick={onOpenAdmin}
+              className="hidden items-center gap-1.5 rounded-[4px] border border-ink/20 px-4 py-2.5 text-[13px] font-bold text-ink/60 transition-all duration-200 hover:border-ink hover:bg-ink hover:text-canvas lg:inline-flex"
+              aria-label="Open admin panel"
+            >
+              <Settings className="h-4 w-4" />
+              <span>Admin</span>
+            </button>
+          )}
 
           <button
             type="button"
@@ -137,6 +149,17 @@ export function Navbar({ activeSection }) {
             <span>Get in Touch</span>
             <ArrowUpRight className="h-4 w-4" />
           </a>
+
+          {onOpenAdmin && (
+            <button
+              type="button"
+              onClick={() => { handleLinkClick(); onOpenAdmin(); }}
+              className="mt-2 flex w-full items-center justify-center gap-2 rounded-[4px] border border-ink/20 px-4 py-3.5 text-[15px] font-bold text-ink/70 transition-colors hover:border-ink hover:bg-ink hover:text-canvas"
+            >
+              <Settings className="h-4 w-4" />
+              <span>Admin Panel</span>
+            </button>
+          )}
         </div>
       </div>
     </header>
