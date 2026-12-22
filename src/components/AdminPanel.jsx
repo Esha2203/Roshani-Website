@@ -6,6 +6,7 @@ import {
   Database,
   Download,
   ExternalLink,
+  FolderOpen,
   Inbox,
   Layers,
   LayoutDashboard,
@@ -19,7 +20,7 @@ import {
   Settings,
   X,
 } from 'lucide-react';
-import { BRAND } from '../data/content.js';
+import { BRAND, PORTFOLIO_PROJECTS } from '../data/content.js';
 import roshaniLogo from '../assets/roshani-logo.png';
 
 const STORAGE_KEY = 'rt_admin_api_key';
@@ -28,6 +29,7 @@ const NAV_ITEMS = [
   { id: 'overview', label: 'Overview', icon: LayoutDashboard },
   { id: 'inquiries', label: 'Inquiries', icon: Inbox },
   { id: 'catalog', label: 'Services & Solutions', icon: Layers },
+  { id: 'projects', label: 'Portfolio', icon: FolderOpen },
   { id: 'settings', label: 'System Status', icon: Settings },
 ];
 
@@ -720,6 +722,45 @@ export function AdminPanel({ onBackHome }) {
                         {solution.title}
                       </h3>
                       <p className="mt-2 text-meta text-ink/70">{solution.description}</p>
+                    </div>
+                  ))}
+                </div>
+              </div>
+            </div>
+          )}
+
+          {/* PORTFOLIO MODULE */}
+          {activeTab === 'projects' && (
+            <div className="space-y-8">
+              <div className="flex flex-col gap-2 rounded-[4px] border border-ink/15 bg-ink/[0.025] px-5 py-4 text-meta text-ink/75 sm:flex-row sm:items-center sm:justify-between">
+                <span>
+                  Portfolio entries are managed in{' '}
+                  <code className="rounded-[4px] bg-ink/[0.07] px-1.5 py-0.5 text-[13px]">src/data/content.js</code>{' '}
+                  under <code className="rounded-[4px] bg-ink/[0.07] px-1.5 py-0.5 text-[13px]">PORTFOLIO_PROJECTS</code>. Replace sample placeholders with actual project references.
+                </span>
+              </div>
+
+              <div>
+                <h2 className="mb-4 font-display text-xl font-bold text-ink">
+                  Portfolio Projects ({PORTFOLIO_PROJECTS.length})
+                </h2>
+                <div className="grid gap-4 md:grid-cols-2 xl:grid-cols-3">
+                  {PORTFOLIO_PROJECTS.map((project) => (
+                    <div
+                      key={project.id}
+                      className="rounded-[4px] border border-ink/15 bg-canvas p-5"
+                    >
+                      <div className="mb-3 flex items-center justify-between text-[12px] font-bold uppercase tracking-[0.1em] text-ink/50">
+                        <span className="rounded-[4px] bg-ink px-2 py-0.5 text-cyan-brand">{project.category}</span>
+                        <span>{project.tags.length} tags</span>
+                      </div>
+                      <h3 className="font-display text-[16px] font-bold text-ink">{project.title}</h3>
+                      <p className="mt-2 text-meta text-ink/70 line-clamp-2">{project.description}</p>
+                      <div className="mt-3 flex flex-wrap gap-1.5">
+                        {project.tags.map((tag) => (
+                          <span key={tag} className="rounded-[4px] border border-ink/15 px-2 py-0.5 text-[12px] text-ink/60">{tag}</span>
+                        ))}
+                      </div>
                     </div>
                   ))}
                 </div>

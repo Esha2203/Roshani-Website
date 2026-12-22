@@ -303,3 +303,48 @@ export const SOCIAL_LINKS = [
   { label: 'LinkedIn (Add URL)', href: '#contact', external: false, placeholder: true },
   { label: 'YouTube (Add URL)', href: '#contact', external: false, placeholder: true },
 ];
+
+export const INDUSTRIES = [
+  { id: 'architecture', icon: 'Building2', title: 'Architecture & Urban Design', description: 'BIM coordination, 2D drafting, visualization workflows for architects and urban planners.' },
+  { id: 'construction', icon: 'HardHat', title: 'Construction & Infrastructure', description: 'Project documentation, structural modeling, and site coordination support for construction firms.' },
+  { id: 'manufacturing', icon: 'Factory', title: 'Manufacturing & Industrial', description: 'CAD/CAM workflows, 3D modeling, assembly design, and production-ready drawings for manufacturers.' },
+  { id: 'engineering', icon: 'Wrench', title: 'Mechanical Engineering', description: 'FEA/simulation-ready models, mechanical assemblies, tolerance analysis, and engineering documentation.' },
+  { id: 'interior', icon: 'Sofa', title: 'Interior Design', description: 'Space planning, visualization, material boards, and execution drawings for interior professionals.' },
+  { id: 'education', icon: 'BookOpen', title: 'Education & Training Institutes', description: 'Curriculum-aligned software training, lab setup consultancy, and academic batch programs.' },
+];
+
+export const HOW_WE_WORK = [
+  { step: '01', title: 'Requirement Analysis', description: 'We begin by understanding your project scope, existing tools, team structure, and delivery expectations through structured discussions.' },
+  { step: '02', title: 'Planning & Consultation', description: 'Based on your requirements, we propose a tailored solution plan covering software, timelines, training needs, and hardware alignment.' },
+  { step: '03', title: 'Implementation', description: 'Our team executes the engagement—software deployment, design consultancy deliverables, or training sessions—with clear milestones and communication.' },
+  { step: '04', title: 'Delivery & Support', description: 'We hand over final deliverables, verify outcomes with your team, and provide post-engagement support and documentation.' },
+];
+
+export const FAQS = [
+  { id: 'faq-1', q: 'What software platforms does Roshani Technologies support?', a: 'We work with CAD, BIM, and engineering design platforms including AutoCAD, Revit, SketchUp, MicroStation, CATIA, and visualization tools such as 3ds Max, V-Ray, and Enscape. The exact editions and availability are confirmed during consultation.' },
+  { id: 'faq-2', q: 'Can you provide training for our entire corporate team?', a: 'Yes. We offer customized corporate training programs for teams of all sizes. Programs can be delivered on-site or online and are structured around your team\'s active software stack and project workflows.' },
+  { id: 'faq-3', q: 'How do I request a quotation for a project?', a: 'You can use the Request a Quote form on this page, or contact us directly by phone or email. We will schedule a brief call to understand your requirements before preparing a proposal.' },
+  { id: 'faq-4', q: 'Do you offer post-implementation support?', a: 'Yes. After delivery, we provide support to ensure smooth adoption of the implemented workflow or software. The scope of support is agreed upon at the start of each engagement.' },
+  { id: 'faq-5', q: 'Can you help us assess whether our existing hardware is compatible with new software?', a: 'Yes. Hardware compatibility assessment is a dedicated service. We evaluate your current workstations against the requirements of your target software and recommend practical upgrade paths.' },
+  { id: 'faq-6', q: 'What is the typical timeline for a consultancy engagement?', a: 'Timelines vary by scope. A training batch may span a few days to several weeks; a BIM consultancy engagement for a construction project may take several months. We provide timeline estimates after the requirement analysis stage.' },
+];
+
+export const PORTFOLIO_PROJECTS = [
+  { id: 'proj-1', category: 'BIM & Architecture', title: 'Commercial Complex BIM Coordination', description: 'Full BIM coordination workflow setup for a commercial complex project including clash detection and documentation standards. Sample placeholder — replace with actual project details.', tags: ['Revit', 'BIM', 'AutoCAD'], imageKey: 'bim' },
+  { id: 'proj-2', category: 'Product Design', title: 'Industrial Equipment 3D Modeling', description: 'Detailed 3D CAD assembly and manufacturing drawings for industrial equipment. Sample placeholder — replace with actual project details.', tags: ['CATIA', '3D CAD', 'Manufacturing'], imageKey: 'product' },
+  { id: 'proj-3', category: 'Corporate Training', title: 'Enterprise CAD Upskilling Program', description: 'Structured multi-week CAD training program for a corporate engineering team. Sample placeholder — replace with actual project details.', tags: ['AutoCAD', 'Training', 'Corporate'], imageKey: 'enterprise' },
+  { id: 'proj-4', category: 'Visualization', title: 'Architectural Visualization Project', description: 'High-quality architectural visualization and rendering workflow for a residential development. Sample placeholder.', tags: ['3ds Max', 'V-Ray', 'Visualization'], imageKey: 'bim' },
+  { id: 'proj-5', category: 'Interior Design', title: 'Interior Space Planning & Documentation', description: 'Interior layout planning, visualization, and execution drawing package. Sample placeholder.', tags: ['SketchUp', 'Interior', 'Documentation'], imageKey: 'product' },
+  { id: 'proj-6', category: 'BIM & Architecture', title: 'Infrastructure Coordination Support', description: 'Structural and MEP BIM coordination for an infrastructure project. Sample placeholder.', tags: ['Revit', 'MicroStation', 'Infrastructure'], imageKey: 'enterprise' },
+];
+
+export const BROCHURE = {
+  path: '/brochure/roshani-technologies-brochure.pdf',
+  label: 'Download Company Brochure',
+  note: 'Place your PDF at public/brochure/roshani-technologies-brochure.pdf to enable download.',
+};
+
+export const WHATSAPP = {
+  number: '919408788205',
+  message: 'Hello, I am reaching out from the Roshani Technologies website. I would like to inquire about your services.',
+};
