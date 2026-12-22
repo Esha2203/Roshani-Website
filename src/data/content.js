@@ -341,7 +341,7 @@ export const PORTFOLIO_PROJECTS = [
 export const BROCHURE = {
   path: '/brochure/roshani-technologies-brochure.pdf',
   label: 'Download Company Brochure',
-  note: 'Place your PDF at public/brochure/roshani-technologies-brochure.pdf to enable download.',
+  note: 'Replace public/brochure/roshani-technologies-brochure.pdf with your actual company brochure PDF.',
 };
 
 export const WHATSAPP = {
